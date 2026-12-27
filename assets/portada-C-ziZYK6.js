@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/liquido-QovLEoPk.js","assets/gsap-B-kaMygS.js"])))=>i.map(i=>d[i]);
-import{t}from"./preload-helper-ClNy53ci.js";var e=document.documentElement;if(!matchMedia(`(prefers-reduced-motion: reduce)`).matches){let n=()=>t(()=>import(`./liquido-QovLEoPk.js`).then(t=>()=>t.iniciar(`/dijimmy/`)),__vite__mapDeps([0,1])).catch(t=>{console.warn(t),e.classList.remove(`vivo`)});document.readyState===`complete`?n():addEventListener(`load`,n,{once:!0})}
